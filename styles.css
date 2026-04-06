@@ -1,0 +1,93 @@
+:root {
+    --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    --card-bg: rgba(30, 41, 59, 0.7);
+    --accent: #818cf8;
+    --text-white: #f8fafc;
+    --text-muted: #94a3b8;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--bg-gradient);
+    color: var(--text-white);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.weather-app {
+    width: 100%;
+    max-width: 450px;
+    padding: 2rem;
+}
+
+/* Search Area */
+.search-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 2.5rem;
+}
+
+#city-input {
+    flex: 1;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    padding: 12px 18px;
+    border-radius: 12px;
+    color: white;
+    outline: none;
+}
+
+#city-input:focus {
+    border-color: var(--accent);
+}
+
+#search-btn {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Main Display */
+.main-stats {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+#city-name { font-size: 2.5rem; margin-bottom: 0.2rem; }
+#date { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem; }
+#temp { font-size: 4.5rem; font-weight: 700; margin: 0.5rem 0; }
+#description { text-transform: capitalize; color: var(--accent); font-weight: 600; letter-spacing: 1px; }
+
+/* Details Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.detail-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    padding: 15px 10px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.detail-card span { font-size: 0.7rem; color: var(--text-muted); display: block; margin-bottom: 5px; }
+.detail-card p { font-weight: 600; font-size: 1rem; }
+
+/* Error Handling */
+.error-hide { display: none; text-align: center; color: #fb7185; }

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Real-Time Weather</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="weather-app">
+        <header class="search-container">
+            <input type="text" id="city-input" placeholder="Enter city name..." spellcheck="false">
+            <button id="search-btn">Search</button>
+        </header>
+
+        <main class="weather-display">
+            <div id="weather-info" class="weather-info">
+                <div class="main-stats">
+                    <h1 id="city-name">Lagos</h1>
+                    <p id="date">Friday, Feb 27</p>
+                    <img src="https://openweathermap.org/img/wn/01d@4x.png" alt="weather-icon" id="weather-icon">
+                    <h2 id="temp">28°C</h2>
+                    <p id="description">Clear Sky</p>
+                </div>
+
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <span>Humidity</span>
+                        <p id="humidity">65%</p>
+                    </div>
+                    <div class="detail-card">
+                        <span>Wind Speed</span>
+                        <p id="wind-speed">12 km/h</p>
+                    </div>
+                    <div class="detail-card">
+                        <span>Feels Like</span>
+                        <p id="feels-like">30°C</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="error-message" class="error-hide">
+                <p>City not found. Please try again.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
